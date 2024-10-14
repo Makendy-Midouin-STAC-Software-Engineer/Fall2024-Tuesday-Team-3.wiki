@@ -15,18 +15,14 @@ It is the game administrator's job to oversee the leaderboards, ensuring the com
 
 ## Epics
 
-Game Maintenance/Development
-
+## Game Maintenance/Development
 As a game developer, I want to debug, optimize performance, balance difficulty, and implement new features or updates so that players have a smooth and engaging experience.
 
-Engagement/Feedback
-
+## Engagement/Feedback
 As a player, I want to receive visual and audio responses, such as rewards and success indicators, so that I stay motivated and engaged as I navigate through the mazes.
 
-Difficulty Scaling
-
+## Difficulty Scaling
 As a game developer, I want to scale the difficulty of mazes with more complex layouts and tougher obstacles as players progress so that both puzzle enthusiasts and competitive gamers find the challenge rewarding.
 
-Puzzle/Obstacle Generation
-
+## Puzzle/Obstacle Generation
 As a player, I want to encounter dynamic puzzles and obstacles within the mazes so that every playthrough feels unique and offers new challenges.
