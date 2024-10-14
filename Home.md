@@ -12,4 +12,6 @@ The game developer is responsible for maintaining the existing version of the ga
 ## Game Administrator
 It is the game administrator's job to oversee the leaderboards, ensuring the competition is fair. They moderate the scoreboards by ensuring scores are obtained by proper means and not fraudulent. The administrators also monitor the player's feedback, bug reports, and discussions in the community. This information is then sent to the game developers. Once a new version of the game is complete the administrators ensure that the game is up to date and the patches are applied.
 
-# Epics
+
+## Epics(Features)
+The game developer is responsible for debugging, optimizing performance, balancing difficulty, and implementing new features or updates. Visual and audio responses, such as rewards and success indicators, keep players engaged and motivated as they navigate through the mazes. The difficulty of mazes increases as players progress, with more complex layouts and tougher obstacles, tailored to puzzle enthusiasts and competitive gamers. Dynamic challenges are introduced through procedurally generated puzzles and obstacles as players navigate the maze.
