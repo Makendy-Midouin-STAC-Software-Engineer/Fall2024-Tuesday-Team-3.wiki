@@ -13,7 +13,7 @@ The game developer is responsible for maintaining the existing version of the ga
 It is the game administrator's job to oversee the leaderboards, ensuring the competition is fair. They moderate the scoreboards by ensuring scores are obtained by proper means and not fraudulent. The administrators also monitor the player's feedback, bug reports, and discussions in the community. This information is then sent to the game developers. Once a new version of the game is complete the administrators ensure that the game is up to date and the patches are applied.
 
 
-## Epics
+## Epics(Features)
 
 ## Game Maintenance/Development
 As a game developer, I want to debug, optimize performance, balance difficulty, and implement new features or updates so that players have a smooth and engaging experience.
