@@ -6,9 +6,11 @@
 
 # Player Movement
 
-![3](https://github.com/user-attachments/assets/5388048a-fa88-4587-a5e9-14f5b5c809b6)
+![Blank diagram-4](https://github.com/user-attachments/assets/3c468b49-2499-4780-9be9-e458572de307)
+
+
 
 
 # Completing a Maze and Updating the Leaderboard
 
-![3](https://github.com/user-attachments/assets/d87215a4-83d6-4b0a-83f2-1c68b6773eb0)
+![Blank diagram-4](https://github.com/user-attachments/assets/6f8adfb6-d602-4f11-8da9-12036e3a548c)
