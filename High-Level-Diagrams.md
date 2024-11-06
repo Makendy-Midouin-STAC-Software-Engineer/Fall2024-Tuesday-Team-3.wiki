@@ -13,4 +13,4 @@
 
 # Completing a Maze and Updating the Leaderboard
 
-![Blank diagram-4](https://github.com/user-attachments/assets/6f8adfb6-d602-4f11-8da9-12036e3a548c)
+![Blank diagram-5](https://github.com/user-attachments/assets/4bc53c53-b69f-4ac5-a85c-b1b20255cc90)
